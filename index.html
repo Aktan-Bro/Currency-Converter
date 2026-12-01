@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Currency Converter</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="img/US-dollar.png">
+</head>
+
+<body>
+  <header id="verh">
+    <h1 id="zagolovok">Currency Converter</h1>
+    <p id="opisanie">Check live rates, set rate alerts, receive notifications and more.</p>
+  </header>
+
+  <main id="glavnoe">
+    <div id="kartochka">
+      <section id="blok1">
+        <p class="podpis">Amount</p>
+        <div class="stroka">
+          <div class="flag" id="flag1"></div>
+          <div class="vybor">
+            <span id="kod1">USD</span>
+            <span class="strelka">⌄</span>
+            <select id="valyuta1"></select>
+          </div>
+          <input id="summa1" type="text" inputmode="decimal" value="1000.00">
+        </div>
+      </section>
+      <div id="liniya"></div>
+      <button id="obmen" type="button">⇅</button>
+      <section id="blok2">
+        <p class="podpis">Converted Amount</p>
+        <div class="stroka">
+          <div class="flag" id="flag2"></div>
+          <div class="vybor">
+            <span id="kod2">SGD</span>
+            <span class="strelka">⌄</span>
+            <select id="valyuta2"></select>
+          </div>
+          <input id="summa2" type="text" inputmode="decimal" value="1356.74">
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer id="niz">
+    <p id="podpis-kurs">Indicative Exchange Rate</p>
+    <p id="kurs">1 USD = 1.36 SGD</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
