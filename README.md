@@ -62,7 +62,7 @@
 3. Откройте `script.js` и вставьте ключ:
 
    ```js
-   const KLYUCH = "ВАШ_КЛЮЧ";
+   const KLYUCH = "d5ae2b9ea302083046060b54";
    ```
 
 4. Откройте папку `currency-converter` в VS Code, нажмите правой кнопкой на `index.html` и выберите **Open with Live Server** (нужно расширение Live Server). Можно просто открыть `index.html` в браузере.
