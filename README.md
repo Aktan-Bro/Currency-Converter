@@ -4,8 +4,8 @@
 
 ## 🔗 Демо
 
-- Посмотреть сайт: `github.com/ваш-ник/currency-converter` (ссылка на GitHub Pages)
-- Посмотреть макет: `figma.com/design/...` (ссылка на ваш макет)
+- Посмотреть сайт: https://aktan-bro.github.io/Currency-Converter/
+- Посмотреть макет: https://www.figma.com/design/TSL18JxGSizhJmpVLY8Dhu/Currency-Converter--Community-?t=0ZzcPS25UftXRFhw-1
 
 ## 🛠 Технологии
 
@@ -71,4 +71,4 @@
 
 ## 👩‍💻 Автор
 
-Ваше имя, ваша группа
+Akimkanov Aktan | SCA-25B
