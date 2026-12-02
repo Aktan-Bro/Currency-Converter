@@ -102,8 +102,8 @@ obmen.addEventListener("click", function () {
   valyuta2.value = vremenno;
   obnovit();
 });
+
 async function zagruzitKursy() {
-  if (KLYUCH === "d5ae2b9ea302083046060b54") return;
   try {
     const otvet = await fetch(`https://v6.exchangerate-api.com/v6/${KLYUCH}/latest/USD`);
     const dannye = await otvet.json();
